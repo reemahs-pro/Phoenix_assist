@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+SpeechRecognition
+pyttsx3
+pyaudio
+selenium
+pyautogui
+pygetwindow
+requests
+pydantic
